@@ -1,0 +1,6 @@
+.env
+chroma_*
+chroma
+.venv
+.venv311
+.DS_Store
